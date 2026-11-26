@@ -21,6 +21,7 @@
   "agent_servers": {
     "pi-acp": {
       "default_config_options": {
+        "thought_level": "high",
         "model": "mistral/mistral-large-4"
       },
       "type": "registry"
