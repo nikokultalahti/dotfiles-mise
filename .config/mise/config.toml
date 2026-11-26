@@ -96,6 +96,7 @@ zoxide = "latest"
 "flatpak-user:com.ranfdev.DistroShelf" = "latest"
 "flatpak-user:io.github.getnf.embellish" = "latest" # Nerd Fonts
 "flatpak-user:org.chromium.Chromium" = "latest"
+"flatpak-user:io.github.amit9838.mousam" = "latest"
 
 # ==============================================================================
 # DOTFILES & TEMPLATES (mise dot)
