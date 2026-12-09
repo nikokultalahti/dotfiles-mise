@@ -4,6 +4,8 @@
 # ==============================================================================
 [providers.bitwarden]
 type = "bitwarden"
+backend = "bw"
+auth_command = "bw unlock"
 
 [secrets]
 SSH_CONFIG_PERSONAL         = { provider = "bitwarden", value = "mise-ssh-config-personal/notes" }
