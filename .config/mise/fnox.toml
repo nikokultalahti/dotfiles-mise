@@ -7,3 +7,4 @@ type = "bitwarden"
 
 [secrets]
 SSH_CONFIG_PERSONAL         = { provider = "bitwarden", value = "mise-ssh-config-personal/notes" }
+NEXTDNS_CONFIG              = { provider = "bitwarden", value = "mise-nextdns-config/notes" }

@@ -25,6 +25,7 @@ email = "hello@nikokultalahti.com"
 # ==============================================================================
 [bootstrap.secrets]
 ssh_config_personal = "SSH_CONFIG_PERSONAL"
+nextdns_config = "NEXTDNS_CONFIG"
 
 # ==============================================================================
 # SYSTEM DIRECTORIES AND FILES (mise bootstrap files)
@@ -32,6 +33,13 @@ ssh_config_personal = "SSH_CONFIG_PERSONAL"
 
 [bootstrap.directories."~/.ssh"]
 mode = "0700"
+
+[bootstrap.files."/etc/systemd/resolved.conf"]
+content = '{{ secret(name="nextdns_config") }}'
+template = true
+owner = "root"
+group = "root"
+mode = "0644"
 
 # ==============================================================================
 # PERSONAL TOOLS (mise install)
