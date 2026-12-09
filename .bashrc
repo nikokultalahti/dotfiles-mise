@@ -56,7 +56,7 @@ if [[ $- == *i* ]]; then
     fi
 
     if command -v bat >/dev/null 2>&1; then
-        alias cat='bat --style=plain --pager=never'
+        alias cat='bat --style=plain --paging=never'
     fi
 
     alias ..='cd ..'

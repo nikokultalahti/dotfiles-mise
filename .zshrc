@@ -58,7 +58,7 @@ if command -v eza >/dev/null 2>&1; then
     alias l1='eza -1'
 fi
 
-alias cat='bat --style=plain --pager=never' 2>/dev/null
+alias cat='bat --style=plain --paging=never' 2>/dev/null
 
 alias ..='cd ..'
 alias ...='cd ../..'
